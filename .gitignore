@@ -1,0 +1,39 @@
+# Python artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+
+# PySide6 / Qt build artifacts
+*.qmlc
+*.rcc
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Conda / virtual environments
+.env/
+.venv/
+env/
+venv/
+.conda/
+conda-meta/
+envs/
+pkgs/
+.micromamba/
+
+# IDEs and editors
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# Testing
+.pytest_cache/
+
+# OS files
+.DS_Store
+Thumbs.db
